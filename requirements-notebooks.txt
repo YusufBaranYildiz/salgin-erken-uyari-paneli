@@ -1,0 +1,12 @@
+-r requirements.txt
+jupyter
+requests
+pytrends
+huggingface_hub
+scikit-learn
+tensorflow>=2.16
+transformers
+matplotlib
+seaborn
+scipy
+joblib
